@@ -1,0 +1,1619 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      TechNova Solutions S.A.S. | Portal de Seguridad y Salud en el Trabajo
+      (SST)
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="brand">
+          <div class="brand-logo">TN</div>
+          <div>
+            <h1>TechNova Solutions S.A.S.</h1>
+            <span
+              >Sistema de Gestión de Seguridad y Salud en el Trabajo
+              (SG-SST)</span
+            >
+          </div>
+        </div>
+        <nav id="main-nav">
+          <button class="nav-btn active" data-target="empresa">Nuestra Empresa</button>
+          <button class="nav-btn" data-target="instalaciones">Instalaciones</button>
+          <button class="nav-btn" data-target="matriz">Matriz GTC 45</button>
+          <button class="nav-btn" data-target="pausas">Pausas Activas y Alertas</button>
+          <button class="nav-btn" data-target="galeria">Galería Antes/Después (20)</button>
+          <button class="nav-btn" data-target="glosario">Glosario SST (30)</button>
+          <button class="nav-btn" data-target="marco-legal">Marco Legal SST</button>
+          <button class="nav-btn" data-target="puesto">Puesto Ideal Dev</button>
+          <button class="nav-btn" data-target="checklist">Lista Chequeo QA</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="empresa" class="module-section active">
+        <div class="hero-empresa">
+          <div class="hero-text">
+            <span class="eyebrow">Sector tecnología y desarrollo de software</span>
+            <h2>TechNova Solutions S.A.S.</h2>
+            <p>
+              Empresa colombiana dedicada al diseño, desarrollo, implementación
+              y mantenimiento de soluciones de software, con la seguridad y la
+              salud de su gente como parte de cada proyecto.
+            </p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>~50</strong><span>trabajadores</span></div>
+            <div class="stat"><strong>5</strong><span>áreas operativas</span></div>
+            <div class="stat"><strong>S.A.S.</strong><span>empresa ficticia</span></div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h2>Selección de empresa base</h2>
+          <p>Ficha de identificación y caracterización inicial de la organización sobre la que se construye todo el sistema de gestión.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="card info-card">
+            <span class="info-label">Nombre de la empresa</span>
+            <p>TechNova Solutions S.A.S.</p>
+          </div>
+          <div class="card info-card">
+            <span class="info-label">Sector económico</span>
+            <p>Tecnología y desarrollo de software.</p>
+          </div>
+          <div class="card info-card">
+            <span class="info-label">Tipo de empresa</span>
+            <p>Empresa ficticia dedicada al desarrollo de soluciones tecnológicas y prestación de servicios informáticos.</p>
+          </div>
+        </div>
+
+        <div class="card prose-card">
+          <h3>Perfil general</h3>
+          <p>
+            TechNova Solutions S.A.S. es una empresa ficticia colombiana dedicada al diseño, desarrollo,
+            implementación y mantenimiento de soluciones de software para pequeñas, medianas y grandes
+            empresas. Su actividad económica se enfoca en la creación de aplicaciones web y móviles,
+            desarrollo de plataformas empresariales, administración de bases de datos y prestación de
+            servicios de soporte técnico y mantenimiento de infraestructura tecnológica.
+          </p>
+          <p>
+            La empresa cuenta aproximadamente con <strong>50 trabajadores</strong>, distribuidos en
+            diferentes áreas administrativas y operativas, quienes utilizan recursos tecnológicos para
+            desarrollar sus actividades diarias.
+          </p>
+        </div>
+
+        <h3 class="subtitle">Áreas operativas de la empresa</h3>
+        <div class="areas-grid">
+          <article class="card area-card">
+            <span class="area-num">1</span>
+            <h4>Estaciones de desarrollo</h4>
+            <p>Espacio equipado con computadores de alto rendimiento, monitores y herramientas de programación utilizadas por los desarrolladores de software para diseñar, probar y mantener aplicaciones.</p>
+            <button class="btn btn-primary btn-sm" data-goto-area="Estaciones de Desarrollo">Ver peligros del área</button>
+          </article>
+          <article class="card area-card">
+            <span class="area-num">2</span>
+            <h4>Sala de servidores y racks</h4>
+            <p>Área restringida donde se encuentran los servidores físicos, equipos de almacenamiento, dispositivos de red, switches, routers, sistemas de respaldo eléctrico y demás componentes necesarios para garantizar el funcionamiento de los servicios tecnológicos.</p>
+            <button class="btn btn-primary btn-sm" data-goto-area="Sala de Servidores">Ver peligros del área</button>
+          </article>
+          <article class="card area-card">
+            <span class="area-num">3</span>
+            <h4>Área de soporte técnico</h4>
+            <p>Encargada de atender incidentes relacionados con equipos de cómputo, conectividad, instalación de programas, mantenimiento preventivo y correctivo, y asistencia a los usuarios de la organización.</p>
+            <button class="btn btn-primary btn-sm" data-goto-area="Soporte Técnico">Ver peligros del área</button>
+          </article>
+          <article class="card area-card">
+            <span class="area-num">4</span>
+            <h4>Área administrativa</h4>
+            <p>Responsable de gestionar los procesos financieros, contables, comerciales y de recursos humanos, haciendo uso de los sistemas informáticos de la empresa.</p>
+            <button class="btn btn-primary btn-sm" data-goto-area="Área Administrativa">Ver peligros del área</button>
+          </article>
+          <article class="card area-card">
+            <span class="area-num">5</span>
+            <h4>Área de teletrabajo</h4>
+            <p>Algunos colaboradores, especialmente desarrolladores y personal administrativo, realizan sus actividades de manera remota mediante conexiones seguras a los sistemas y recursos corporativos.</p>
+            <button class="btn btn-primary btn-sm" data-goto-area="Teletrabajo">Ver peligros del área</button>
+          </article>
+        </div>
+
+        <div class="card prose-card ti-card">
+          <h3>Rol del área de TI dentro de la organización</h3>
+          <p>
+            El área de Tecnologías de la Información (TI) cumple un papel fundamental en TechNova Solutions S.A.S.,
+            ya que es responsable de administrar, mantener y proteger toda la infraestructura tecnológica de la empresa.
+          </p>
+          <p>
+            Entre sus principales funciones se encuentran garantizar la disponibilidad de los servidores y las redes,
+            gestionar los equipos de cómputo, implementar políticas de seguridad informática, realizar copias de
+            seguridad, controlar los accesos a la información, brindar soporte técnico y asegurar la continuidad de
+            los servicios tecnológicos.
+          </p>
+          <p>
+            Además, el área de TI trabaja conjuntamente con el equipo de desarrollo para proporcionar las herramientas,
+            plataformas y recursos necesarios para la creación y mantenimiento de soluciones de software.
+          </p>
+        </div>
+      </section>
+
+      <section id="instalaciones" class="module-section">
+        <div class="section-header">
+          <h2>Nuestras Instalaciones</h2>
+          <p>
+            Recorrido visual por la sede: recepción, puestos de trabajo, zonas comunes, puntos ecológicos,
+            zona de almacenamiento de residuos electrónicos y señalización de emergencia.
+          </p>
+        </div>
+        <div class="chips" id="inst-chips" role="tablist" aria-label="Filtrar instalaciones"></div>
+        <div class="inst-grid" id="inst-container"></div>
+      </section>
+
+      <section id="matriz" class="module-section">
+        <div class="section-header">
+          <h2>
+            Matriz de Identificación de Peligros y Valoración de Riesgos (GTC
+            45)
+          </h2>
+          <p>
+            Consulta los peligros por área de trabajo, clasificación técnica,
+            consecuencias y controles aplicados en TechNova Solutions S.A.S.
+          </p>
+        </div>
+
+        <div class="card filters-bar">
+          <div class="input-group">
+            <label for="search-matriz">Buscar peligro o control</label>
+            <input
+              type="text"
+              id="search-matriz"
+              placeholder="Ej. Túnel carpiano, servidores, fatiga..."
+            />
+          </div>
+          <div class="input-group">
+            <label for="filter-area">Área de Trabajo</label>
+            <select id="filter-area">
+              <option value="TODAS">Todas las áreas</option>
+              <option value="Estaciones de Desarrollo">
+                Estaciones de Desarrollo
+              </option>
+              <option value="Sala de Servidores">Sala de Servidores</option>
+              <option value="Soporte Técnico">Soporte Técnico</option>
+              <option value="Área Administrativa">Área Administrativa</option>
+              <option value="Teletrabajo">Teletrabajo</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="filter-clasificacion">Clasificación GTC 45</label>
+            <select id="filter-clasificacion">
+              <option value="TODAS">Todas las clasificaciones</option>
+              <option value="Biomecánico">Biomecánico</option>
+              <option value="Psicosocial">Psicosocial</option>
+              <option value="Físico">Físico</option>
+              <option value="Condiciones de Seguridad">
+                Condiciones de Seguridad
+              </option>
+              <option value="Fenómenos Naturales">Fenómenos Naturales</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="filter-nivel">Nivel de Riesgo</label>
+            <select id="filter-nivel">
+              <option value="TODOS">Todos los niveles</option>
+              <option value="Alto (I)">Alto (I - No Aceptable)</option>
+              <option value="Medio-Alto (II)">
+                Medio-Alto (II - Control Específico)
+              </option>
+              <option value="Medio (III)">Medio (III - Mejorable)</option>
+              <option value="Bajo (IV)">Bajo (IV - Aceptable)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Área</th>
+                <th>Clasificación GTC 45</th>
+                <th>Peligro Identificado</th>
+                <th>Riesgos y Consecuencias</th>
+                <th>Nivel de Riesgo</th>
+                <th>Medidas de Prevención y Control</th>
+              </tr>
+            </thead>
+            <tbody id="matriz-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="pausas" class="module-section">
+        <div class="section-header">
+          <h2>Pausas Activas Guiadas y Control de Fatiga</h2>
+          <p>
+            Activa los temporizadores preventivos para aplicar la regla visual
+            20-20-20 y realiza cada pausa activa con su propio cronómetro guiado.
+          </p>
+        </div>
+
+        <div class="edit-toolbar">
+          <button class="btn btn-edit" data-toggle-edit aria-pressed="false">✏️ Modo edición de imágenes</button>
+          <span class="edit-hint">Actívalo para cambiar las imágenes de los ejercicios y de las alertas desde esta misma página.</span>
+        </div>
+
+        <div class="timers-grid">
+          <div class="timer-card">
+            <h3>Regla Visual 20-20-20</h3>
+            <p class="timer-sub">Cada 20 min, mira a 6 metros (20 pies) por 20 segundos.</p>
+            <div class="timer-display" id="timer-visual">20:00</div>
+            <div class="timer-actions">
+              <button class="btn btn-primary" onclick="toggleTimer('visual')">Iniciar / Pausar</button>
+              <button class="btn btn-outline" onclick="resetTimer('visual')">Reiniciar</button>
+              <button class="btn btn-accent" onclick="triggerAlert('visual')">Probar Alerta</button>
+            </div>
+            <div class="alert-img-slot" id="alert-slot-visual"></div>
+          </div>
+
+          <div class="timer-card">
+            <h3>Pausa Activa Muscular</h3>
+            <p class="timer-sub">Descanso activo cada 60 minutos de trabajo continuo.</p>
+            <div class="timer-display" id="timer-muscular">60:00</div>
+            <div class="timer-actions">
+              <button class="btn btn-primary" onclick="toggleTimer('muscular')">Iniciar / Pausar</button>
+              <button class="btn btn-outline" onclick="resetTimer('muscular')">Reiniciar</button>
+              <button class="btn btn-accent" onclick="triggerAlert('muscular')">Probar Alerta</button>
+            </div>
+            <div class="alert-img-slot" id="alert-slot-muscular"></div>
+          </div>
+        </div>
+
+        <h3 class="subtitle">Ejercicios guiados con cronómetro</h3>
+        <div class="exercises-grid" id="exercises-container"></div>
+      </section>
+
+      <section id="galeria" class="module-section">
+        <div class="section-header">
+          <h2>Galería Interactiva: 20 Hallazgos de Seguridad (Antes y Después)</h2>
+          <p>
+            Compara con fotografías la condición insegura inicial frente a la medida correctiva
+            implementada. Arrastra el control sobre la imagen o cambia a la vista lado a lado.
+          </p>
+        </div>
+
+        <div class="card gallery-toolbar">
+          <div class="input-group" style="min-width: 240px; flex: 1">
+            <label for="filter-galeria-area">Filtrar hallazgos por área</label>
+            <select id="filter-galeria-area">
+              <option value="TODAS">Todas las áreas (20 Hallazgos)</option>
+              <option value="Estaciones de Desarrollo">Estaciones de Desarrollo</option>
+              <option value="Sala de Servidores">Sala de Servidores</option>
+              <option value="Soporte Técnico">Soporte Técnico</option>
+              <option value="Área Administrativa">Área Administrativa</option>
+              <option value="Teletrabajo">Teletrabajo</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label>Tipo de vista</label>
+            <div class="seg" id="ba-mode">
+              <button class="seg-btn active" data-mode="slider">Deslizador</button>
+              <button class="seg-btn" data-mode="side">Lado a lado</button>
+            </div>
+          </div>
+          <div class="input-group">
+            <label>Imágenes</label>
+            <button class="btn btn-edit" data-toggle-edit aria-pressed="false">✏️ Modo edición</button>
+          </div>
+        </div>
+        <p class="edit-hint edit-hint-block">
+          En modo edición cada tarjeta muestra botones para subir o cambiar la foto de <strong>ANTES</strong> y de
+          <strong>DESPUÉS</strong>. También puedes dejar los archivos en la carpeta <code>images/hallazgos/</code>
+          con el nombre indicado en cada tarjeta.
+        </p>
+
+        <div class="gallery-grid" id="gallery-container"></div>
+      </section>
+
+      <section id="glosario" class="module-section">
+        <div class="section-header">
+          <h2>
+            Glosario Técnico de Seguridad y Salud en el Trabajo (30 Términos)
+          </h2>
+          <p>
+            Glosario ilustrado con la definición técnica y un ejemplo práctico aplicado a TechNova Solutions S.A.S. de
+            cada uno de los 30 términos fundamentales de Seguridad y Salud en el Trabajo.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 1.5rem">
+          <div class="input-group">
+            <label for="search-glosario"
+              >Buscar término o definición en vivo</label
+            >
+            <input
+              type="text"
+              id="search-glosario"
+              placeholder="Escribe una palabra clave (ej. Accidente, Ergonomía, GTC 45, COPASST...)"
+            />
+          </div>
+        </div>
+
+        <div class="glossary-grid" id="glossary-container"></div>
+      </section>
+
+      <section id="marco-legal" class="module-section">
+        <div class="section-header">
+          <h2>Legislación Básica de Seguridad y Salud en el Trabajo en Colombia</h2>
+          <p>
+            Preguntas clave del marco normativo (Ley 100 de 1993, Ley 1562 de 2012, Resoluciones 2013 de 1986, 1401 de 2007,
+            0312 de 2019 y 3461 de 2025, entre otras), cada una con su aplicación práctica en TechNova Solutions S.A.S.
+          </p>
+        </div>
+
+        <div class="card legal-toolbar">
+          <div class="input-group" style="flex: 1; min-width: 240px">
+            <label for="search-legal">Buscar en la normativa</label>
+            <input type="text" id="search-legal" placeholder="Ej. COPASST, Resolución 0312, accidente de trabajo, ARL..." />
+          </div>
+          <div class="legal-actions">
+            <button class="btn btn-primary" id="legal-open-all">Expandir todo</button>
+            <button class="btn btn-dark" id="legal-close-all">Contraer todo</button>
+          </div>
+          <span class="legal-count" id="legal-count">20 de 20 preguntas</span>
+        </div>
+
+        <div class="legal-list" id="legal-list">
+        <details class="legal-item" id="legal-1" data-text="nombre y explique los componentes o subsistemas de los cuales se compone la ley 100 de 1993.  la ley 100 de 1993 creó el sistema de seguridad social integral en colombia, cuyo propósito es garantizar la protección de las personas frente a diferentes situaciones que puedan afectar su salud, estabilidad económica y bienestar. 
+ de acuerdo con su artículo 8, el sistema está conformado por cuatro componentes principales: 
+ 
+  sistema general de pensiones:  tiene como finalidad proteger económicamente a las personas frente a situaciones de vejez, invalidez y muerte. garantiza el reconocimiento de pensiones y prestaciones económicas a quienes cumplen los requisitos legales. 
+ 
+  aplicación en technova:  los trabajadores deben estar afiliados a una administradora de fondos de pensiones (afp) para realizar sus aportes y construir su protección económica para la vejez. 
+ 
+  sistema general de seguridad social en salud:  busca garantizar la prestación de servicios médicos, prevención de enfermedades, promoción de la salud, diagnóstico, tratamiento y rehabilitación de las personas. 
+ 
+  aplicación en technova:  los desarrolladores y demás empleados deben estar afiliados a una eps para recibir atención médica cuando presenten enfermedades o necesiten servicios de salud. 
+ 
+  sistema general de riesgos laborales:  tiene como finalidad prevenir, proteger y atender a los trabajadores frente a accidentes de trabajo y enfermedades laborales ocasionados por las actividades que realizan. 
+ 
+  aplicación en technova:  la empresa debe afiliar a sus trabajadores a una arl, identificar los riesgos de sus puestos de trabajo y desarrollar actividades de prevención. 
+ 
+  servicios sociales complementarios:  comprenden programas orientados a brindar protección social a personas que se encuentran en condiciones de vulnerabilidad económica y social. 
+ 
+  aplicación en technova:  estos servicios representan mecanismos complementarios de protección social para la población que reúne las condiciones establecidas por la legislación. 
+">
+          <summary><span class="legal-num">1</span><span class="legal-q">Nombre y explique los componentes o subsistemas de los cuales se compone la Ley 100 de 1993.</span></summary>
+          <div class="legal-body">
+<p>La Ley 100 de 1993 creó el Sistema de Seguridad Social Integral en Colombia, cuyo propósito es garantizar la protección de las personas frente a diferentes situaciones que puedan afectar su salud, estabilidad económica y bienestar.</p>
+<p>De acuerdo con su artículo 8, el sistema está conformado por cuatro componentes principales:</p>
+<ol type="I">
+<li><strong>Sistema General de Pensiones:</strong> Tiene como finalidad proteger económicamente a las personas frente a situaciones de vejez, invalidez y muerte. Garantiza el reconocimiento de pensiones y prestaciones económicas a quienes cumplen los requisitos legales.</li>
+</ol>
+<p><em>Aplicación en TechNova:</em> Los trabajadores deben estar afiliados a una administradora de fondos de pensiones (AFP) para realizar sus aportes y construir su protección económica para la vejez.</p>
+<ol start="2" type="I">
+<li><strong>Sistema General de Seguridad Social en Salud:</strong> Busca garantizar la prestación de servicios médicos, prevención de enfermedades, promoción de la salud, diagnóstico, tratamiento y rehabilitación de las personas.</li>
+</ol>
+<p><em>Aplicación en TechNova:</em> Los desarrolladores y demás empleados deben estar afiliados a una EPS para recibir atención médica cuando presenten enfermedades o necesiten servicios de salud.</p>
+<ol start="3" type="I">
+<li><strong>Sistema General de Riesgos Laborales:</strong> Tiene como finalidad prevenir, proteger y atender a los trabajadores frente a accidentes de trabajo y enfermedades laborales ocasionados por las actividades que realizan.</li>
+</ol>
+<p><em>Aplicación en TechNova:</em> La empresa debe afiliar a sus trabajadores a una ARL, identificar los riesgos de sus puestos de trabajo y desarrollar actividades de prevención.</p>
+<ol start="4" type="I">
+<li><strong>Servicios Sociales Complementarios:</strong> Comprenden programas orientados a brindar protección social a personas que se encuentran en condiciones de vulnerabilidad económica y social.</li>
+</ol>
+<p><em>Aplicación en TechNova:</em> Estos servicios representan mecanismos complementarios de protección social para la población que reúne las condiciones establecidas por la legislación.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-2" data-text="¿qué significan las siguientes siglas o acrónimos?  
+
+ 
+ 
+  sigla  
+  significado  
+  función  
+ 
+ 
+ 
+ 
+ eps 
+ entidad promotora de salud 
+ administra la afiliación al sistema de salud y garantiza el acceso a los servicios del pbs. 
+ 
+ 
+ arl 
+ administradora de riesgos laborales 
+ administra el sistema general de riesgos laborales y brinda protección frente a accidentes y enfermedades laborales. 
+ 
+ 
+ ips 
+ institución prestadora de servicios de salud 
+ presta servicios médicos, hospitalarios, diagnósticos y de rehabilitación. 
+ 
+ 
+ pbs 
+ plan de beneficios en salud 
+ conjunto de servicios y tecnologías en salud a los que tienen derecho los afiliados, según las disposiciones vigentes. 
+ 
+ 
+ adres 
+ administradora de los recursos del sistema general de seguridad social en salud 
+ administra y controla los recursos financieros del sistema de salud colombiano. 
+ 
+ 
+ afp 
+ administradora de fondos de pensiones 
+ administra los recursos destinados al sistema pensional de los afiliados. 
+ 
+ 
+  
+  aplicación en technova:  la empresa debe garantizar que sus trabajadores estén afiliados al sistema de salud, pensiones y riesgos laborales. en caso de enfermedad común, el trabajador podrá acudir a su eps; si sufre un accidente de trabajo, recibirá atención a través de la red asistencial correspondiente a su arl. 
+">
+          <summary><span class="legal-num">2</span><span class="legal-q">¿Qué significan las siguientes siglas o acrónimos?</span></summary>
+          <div class="legal-body">
+<table>
+
+<thead>
+<tr class="header">
+<th><strong>Sigla</strong></th>
+<th><strong>Significado</strong></th>
+<th><strong>Función</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>EPS</td>
+<td>Entidad Promotora de Salud</td>
+<td>Administra la afiliación al sistema de salud y garantiza el acceso a los servicios del PBS.</td>
+</tr>
+<tr class="even">
+<td>ARL</td>
+<td>Administradora de Riesgos Laborales</td>
+<td>Administra el Sistema General de Riesgos Laborales y brinda protección frente a accidentes y enfermedades laborales.</td>
+</tr>
+<tr class="odd">
+<td>IPS</td>
+<td>Institución Prestadora de Servicios de Salud</td>
+<td>Presta servicios médicos, hospitalarios, diagnósticos y de rehabilitación.</td>
+</tr>
+<tr class="even">
+<td>PBS</td>
+<td>Plan de Beneficios en Salud</td>
+<td>Conjunto de servicios y tecnologías en salud a los que tienen derecho los afiliados, según las disposiciones vigentes.</td>
+</tr>
+<tr class="odd">
+<td>ADRES</td>
+<td>Administradora de los Recursos del Sistema General de Seguridad Social en Salud</td>
+<td>Administra y controla los recursos financieros del sistema de salud colombiano.</td>
+</tr>
+<tr class="even">
+<td>AFP</td>
+<td>Administradora de Fondos de Pensiones</td>
+<td>Administra los recursos destinados al sistema pensional de los afiliados.</td>
+</tr>
+</tbody>
+</table></div>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe garantizar que sus trabajadores estén afiliados al sistema de salud, pensiones y riesgos laborales. En caso de enfermedad común, el trabajador podrá acudir a su EPS; si sufre un accidente de trabajo, recibirá atención a través de la red asistencial correspondiente a su ARL.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-3" data-text="la ley 1438 de 2011 complementó el sistema general de seguridad social en salud y planteó la modificación de los dos regímenes existentes; nómbrelos y explíquelos.  en colombia existen dos regímenes principales de afiliación al sistema general de seguridad social en salud: 
+ 
+  régimen contributivo  
+ 
+ está dirigido a las personas que tienen capacidad de pago, como trabajadores dependientes, trabajadores independientes y pensionados, quienes realizan aportes económicos al sistema de salud. 
+ en el caso de los trabajadores dependientes, el empleador y el trabajador realizan los aportes correspondientes de acuerdo con la legislación. 
+  ejemplo:  los desarrolladores de software contratados laboralmente por technova deben estar afiliados al régimen contributivo y realizar sus cotizaciones de salud mediante la nómina. 
+ 
+  régimen subsidiado  
+ 
+ está dirigido a las personas que no cuentan con capacidad económica suficiente para asumir las cotizaciones del régimen contributivo y que cumplen las condiciones establecidas para recibir subsidios del estado. 
+  ejemplo:  una persona que no tiene empleo ni ingresos suficientes y cumple los criterios de focalización puede acceder al sistema de salud mediante el régimen subsidiado. 
+ la ley 1438 de 2011 fortaleció el sistema de salud, promovió la atención primaria en salud y buscó mejorar la prestación de los servicios y la cobertura para la población. 
+">
+          <summary><span class="legal-num">3</span><span class="legal-q">La Ley 1438 de 2011 complementó el Sistema General de Seguridad Social en Salud y planteó la modificación de los dos regímenes existentes; nómbrelos y explíquelos.</span></summary>
+          <div class="legal-body">
+<p>En Colombia existen dos regímenes principales de afiliación al Sistema General de Seguridad Social en Salud:</p>
+<ol type="I">
+<li><strong>Régimen contributivo</strong></li>
+</ol>
+<p>Está dirigido a las personas que tienen capacidad de pago, como trabajadores dependientes, trabajadores independientes y pensionados, quienes realizan aportes económicos al sistema de salud.</p>
+<p>En el caso de los trabajadores dependientes, el empleador y el trabajador realizan los aportes correspondientes de acuerdo con la legislación.</p>
+<p><em>Ejemplo:</em> Los desarrolladores de software contratados laboralmente por TechNova deben estar afiliados al régimen contributivo y realizar sus cotizaciones de salud mediante la nómina.</p>
+<ol start="2" type="I">
+<li><strong>Régimen subsidiado</strong></li>
+</ol>
+<p>Está dirigido a las personas que no cuentan con capacidad económica suficiente para asumir las cotizaciones del régimen contributivo y que cumplen las condiciones establecidas para recibir subsidios del Estado.</p>
+<p><em>Ejemplo:</em> Una persona que no tiene empleo ni ingresos suficientes y cumple los criterios de focalización puede acceder al sistema de salud mediante el régimen subsidiado.</p>
+<p>La Ley 1438 de 2011 fortaleció el sistema de salud, promovió la atención primaria en salud y buscó mejorar la prestación de los servicios y la cobertura para la población.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-4" data-text="¿qué reglamenta la resolución 2013 de 1986?  la resolución 2013 de 1986 reglamenta la organización y funcionamiento de los comités de medicina, higiene y seguridad industrial en los lugares de trabajo, actualmente conocidos como comités paritarios de seguridad y salud en el trabajo (copasst). 
+ esta resolución establece aspectos como: 
+ 
+  la conformación del comité.  
+  la representación del empleador y de los trabajadores.  
+  las funciones de sus integrantes.  
+  la elección de los representantes.  
+  la periodicidad de las reuniones.  
+  las responsabilidades relacionadas con la prevención de accidentes y enfermedades laborales.  
+ 
+  aplicación en technova:  la empresa debe conformar un copasst que participe en la identificación de peligros, inspecciones de seguridad, recomendaciones preventivas y seguimiento a las condiciones laborales de sus trabajadores. 
+">
+          <summary><span class="legal-num">4</span><span class="legal-q">¿Qué reglamenta la Resolución 2013 de 1986?</span></summary>
+          <div class="legal-body">
+<p>La Resolución 2013 de 1986 reglamenta la organización y funcionamiento de los Comités de Medicina, Higiene y Seguridad Industrial en los lugares de trabajo, actualmente conocidos como Comités Paritarios de Seguridad y Salud en el Trabajo (COPASST).</p>
+<p>Esta resolución establece aspectos como:</p>
+<ul>
+<li><p>La conformación del comité.</p></li>
+<li><p>La representación del empleador y de los trabajadores.</p></li>
+<li><p>Las funciones de sus integrantes.</p></li>
+<li><p>La elección de los representantes.</p></li>
+<li><p>La periodicidad de las reuniones.</p></li>
+<li><p>Las responsabilidades relacionadas con la prevención de accidentes y enfermedades laborales.</p></li>
+</ul>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe conformar un COPASST que participe en la identificación de peligros, inspecciones de seguridad, recomendaciones preventivas y seguimiento a las condiciones laborales de sus trabajadores.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-5" data-text="¿qué es el comité paritario de seguridad y salud en el trabajo (copasst)?  el copasst es un organismo de promoción y vigilancia de las normas y actividades relacionadas con la seguridad y salud en el trabajo dentro de una empresa. 
+ está conformado por representantes del empleador y de los trabajadores en igual número, quienes trabajan conjuntamente para identificar peligros, proponer medidas preventivas y promover ambientes laborales seguros. 
+  aplicación en technova:  el comité puede realizar inspecciones en las estaciones de desarrollo, revisar las condiciones ergonómicas de los escritorios, verificar la seguridad de la sala de servidores y proponer campañas para prevenir enfermedades laborales. 
+">
+          <summary><span class="legal-num">5</span><span class="legal-q">¿Qué es el Comité Paritario de Seguridad y Salud en el Trabajo (COPASST)?</span></summary>
+          <div class="legal-body">
+<p>El COPASST es un organismo de promoción y vigilancia de las normas y actividades relacionadas con la Seguridad y Salud en el Trabajo dentro de una empresa.</p>
+<p>Está conformado por representantes del empleador y de los trabajadores en igual número, quienes trabajan conjuntamente para identificar peligros, proponer medidas preventivas y promover ambientes laborales seguros.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> El comité puede realizar inspecciones en las estaciones de desarrollo, revisar las condiciones ergonómicas de los escritorios, verificar la seguridad de la sala de servidores y proponer campañas para prevenir enfermedades laborales.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-6" data-text="¿cómo debe estar compuesto el comité paritario de seguridad y salud en el trabajo en una empresa?  de acuerdo con la resolución 2013 de 1986, la composición depende del número de trabajadores de la empresa. 
+ 
+
+ 
+ 
+  número de trabajadores  
+  representantes del empleador  
+  representantes de los trabajadores  
+  total de principales  
+ 
+ 
+ 
+ 
+ 10 a 49 
+ 1 
+ 1 
+ 2 
+ 
+ 
+ 50 a 499 
+ 2 
+ 2 
+ 4 
+ 
+ 
+ 500 a 999 
+ 3 
+ 3 
+ 6 
+ 
+ 
+ 1.000 o más 
+ 4 
+ 4 
+ 8 
+ 
+ 
+  
+ cada representante principal cuenta con su respectivo suplente. 
+  aplicación en technova:  como la empresa cuenta con aproximadamente 50 trabajadores, debe conformar un copasst integrado por: 
+ 
+  dos representantes principales del empleador y dos suplentes.  
+  dos representantes principales de los trabajadores y dos suplentes.  
+ 
+ en total, serían cuatro representantes principales y cuatro suplentes. 
+">
+          <summary><span class="legal-num">6</span><span class="legal-q">¿Cómo debe estar compuesto el Comité Paritario de Seguridad y Salud en el Trabajo en una empresa?</span></summary>
+          <div class="legal-body">
+<p>De acuerdo con la Resolución 2013 de 1986, la composición depende del número de trabajadores de la empresa.</p>
+<table>
+
+<thead>
+<tr class="header">
+<th><strong>Número de trabajadores</strong></th>
+<th><strong>Representantes del empleador</strong></th>
+<th><strong>Representantes de los trabajadores</strong></th>
+<th><strong>Total de principales</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10 a 49</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>50 a 499</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>500 a 999</td>
+<td>3</td>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>1.000 o más</td>
+<td>4</td>
+<td>4</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada representante principal cuenta con su respectivo suplente.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> Como la empresa cuenta con aproximadamente 50 trabajadores, debe conformar un COPASST integrado por:</p>
+<ul>
+<li><p>Dos representantes principales del empleador y dos suplentes.</p></li>
+<li><p>Dos representantes principales de los trabajadores y dos suplentes.</p></li>
+</ul>
+<p>En total, serían cuatro representantes principales y cuatro suplentes.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-7" data-text="¿cada cuánto se debe reunir el comité paritario de seguridad y salud en el trabajo y en qué lugar?  de acuerdo con la resolución 2013 de 1986: 
+ 
+  el copasst debe reunirse por lo menos una vez al mes.  
+  las reuniones deben realizarse en las instalaciones de la empresa y durante la jornada laboral.  
+  el empleador debe proporcionar el tiempo necesario para que sus integrantes puedan cumplir sus funciones.  
+  el comité también puede reunirse de manera extraordinaria cuando ocurra un accidente grave o exista una situación que lo requiera.  
+ 
+  aplicación en technova:  el copasst puede reunirse mensualmente en una sala de reuniones de la empresa para revisar incidentes, inspecciones, condiciones ergonómicas y situaciones de riesgo identificadas en las áreas de desarrollo y servidores. 
+">
+          <summary><span class="legal-num">7</span><span class="legal-q">¿Cada cuánto se debe reunir el Comité Paritario de Seguridad y Salud en el Trabajo y en qué lugar?</span></summary>
+          <div class="legal-body">
+<p>De acuerdo con la Resolución 2013 de 1986:</p>
+<ul>
+<li><p>El COPASST debe reunirse por lo menos una vez al mes.</p></li>
+<li><p>Las reuniones deben realizarse en las instalaciones de la empresa y durante la jornada laboral.</p></li>
+<li><p>El empleador debe proporcionar el tiempo necesario para que sus integrantes puedan cumplir sus funciones.</p></li>
+<li><p>El comité también puede reunirse de manera extraordinaria cuando ocurra un accidente grave o exista una situación que lo requiera.</p></li>
+</ul>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> El COPASST puede reunirse mensualmente en una sala de reuniones de la empresa para revisar incidentes, inspecciones, condiciones ergonómicas y situaciones de riesgo identificadas en las áreas de desarrollo y servidores.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-8" data-text="en el copasst, ¿quién nombra los representantes del empleador? ¿quién nombra los representantes de los trabajadores?  de acuerdo con la resolución 2013 de 1986: 
+ 
+   representantes del empleador:  son designados directamente por el empleador o representante legal de la empresa.  
+   representantes de los trabajadores:  son elegidos directamente por los trabajadores mediante votación libre.  
+ 
+ los representantes principales deben contar con sus respectivos suplentes. 
+  aplicación en technova:  el gerente general designará a dos trabajadores para representar al empleador, mientras que los demás colaboradores elegirán mediante votación a sus dos representantes. así se garantiza la participación de ambas partes en las decisiones relacionadas con sst. 
+">
+          <summary><span class="legal-num">8</span><span class="legal-q">En el COPASST, ¿quién nombra los representantes del empleador? ¿Quién nombra los representantes de los trabajadores?</span></summary>
+          <div class="legal-body">
+<p>De acuerdo con la Resolución 2013 de 1986:</p>
+<ul>
+<li><p><strong>Representantes del empleador:</strong> Son designados directamente por el empleador o representante legal de la empresa.</p></li>
+<li><p><strong>Representantes de los trabajadores:</strong> Son elegidos directamente por los trabajadores mediante votación libre.</p></li>
+</ul>
+<p>Los representantes principales deben contar con sus respectivos suplentes.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> El gerente general designará a dos trabajadores para representar al empleador, mientras que los demás colaboradores elegirán mediante votación a sus dos representantes. Así se garantiza la participación de ambas partes en las decisiones relacionadas con SST.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-9" data-text="¿cuál es el objeto del decreto 1477 de 2014?  el decreto 1477 de 2014 tiene como objeto expedir la  tabla de enfermedades laborales en colombia , la cual permite identificar las enfermedades que pueden originarse por la exposición a diferentes factores de riesgo en el entorno laboral. 
+ esta tabla tiene dos componentes: 
+ 
+   agentes de riesgo:  permite identificar los factores que pueden ocasionar enfermedades laborales, facilitando su prevención.  
+   grupos de enfermedades:  permite relacionar las enfermedades con los factores de riesgo y facilitar su diagnóstico y reconocimiento.  
+ 
+ además, establece que una enfermedad que no aparezca en la tabla puede ser reconocida como laboral cuando se demuestre la relación de causalidad con los factores de riesgo ocupacional. 
+  aplicación en technova:  los desarrolladores pueden estar expuestos a factores de riesgo biomecánico y psicosocial por posturas prolongadas, movimientos repetitivos, sobrecarga laboral y uso constante de computadores. la tabla permite orientar la identificación y prevención de enfermedades relacionadas con estas exposiciones. 
+">
+          <summary><span class="legal-num">9</span><span class="legal-q">¿Cuál es el objeto del Decreto 1477 de 2014?</span></summary>
+          <div class="legal-body">
+<p>El Decreto 1477 de 2014 tiene como objeto expedir la <strong>Tabla de Enfermedades Laborales en Colombia</strong>, la cual permite identificar las enfermedades que pueden originarse por la exposición a diferentes factores de riesgo en el entorno laboral.</p>
+<p>Esta tabla tiene dos componentes:</p>
+<ol type="I">
+<li><p><strong>Agentes de riesgo:</strong> Permite identificar los factores que pueden ocasionar enfermedades laborales, facilitando su prevención.</p></li>
+<li><p><strong>Grupos de enfermedades:</strong> Permite relacionar las enfermedades con los factores de riesgo y facilitar su diagnóstico y reconocimiento.</p></li>
+</ol>
+<p>Además, establece que una enfermedad que no aparezca en la tabla puede ser reconocida como laboral cuando se demuestre la relación de causalidad con los factores de riesgo ocupacional.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> Los desarrolladores pueden estar expuestos a factores de riesgo biomecánico y psicosocial por posturas prolongadas, movimientos repetitivos, sobrecarga laboral y uso constante de computadores. La tabla permite orientar la identificación y prevención de enfermedades relacionadas con estas exposiciones.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-10" data-text="¿qué reglamenta la resolución 3461 de 2025?  la resolución 3461 del 1 de septiembre de 2025, expedida por el ministerio del trabajo, establece los lineamientos para la  conformación y funcionamiento del comité de convivencia laboral  en entidades públicas y empresas privadas. 
+ su objetivo es establecer las responsabilidades de los empleadores y de las administradoras de riesgos laborales frente a las medidas preventivas y correctivas del acoso laboral. 
+ entre sus principales disposiciones se encuentran: 
+ 
+  la conformación del comité de convivencia laboral.  
+  las funciones y responsabilidades de sus integrantes.  
+  la elaboración de un reglamento de funcionamiento.  
+  la confidencialidad y reserva de la información de los casos.  
+  los procedimientos para recibir y tramitar quejas relacionadas con posibles situaciones de acoso laboral.  
+  las medidas preventivas y correctivas para mejorar la convivencia en el trabajo.  
+ 
+ esta resolución derogó las resoluciones 652 y 1356 de 2012, por lo que es importante utilizar la nueva disposición como referencia vigente. 
+  aplicación en technova:  la empresa debe contar con un comité de convivencia laboral que atienda situaciones de conflictos, intimidación, malos tratos o posibles conductas de acoso entre desarrolladores, supervisores y demás colaboradores, tanto en las instalaciones como en las interacciones laborales virtuales. 
+">
+          <summary><span class="legal-num">10</span><span class="legal-q">¿Qué reglamenta la Resolución 3461 de 2025?</span></summary>
+          <div class="legal-body">
+<p>La Resolución 3461 del 1 de septiembre de 2025, expedida por el Ministerio del Trabajo, establece los lineamientos para la <strong>conformación y funcionamiento del Comité de Convivencia Laboral</strong> en entidades públicas y empresas privadas.</p>
+<p>Su objetivo es establecer las responsabilidades de los empleadores y de las Administradoras de Riesgos Laborales frente a las medidas preventivas y correctivas del acoso laboral.</p>
+<p>Entre sus principales disposiciones se encuentran:</p>
+<ul>
+<li><p>La conformación del Comité de Convivencia Laboral.</p></li>
+<li><p>Las funciones y responsabilidades de sus integrantes.</p></li>
+<li><p>La elaboración de un reglamento de funcionamiento.</p></li>
+<li><p>La confidencialidad y reserva de la información de los casos.</p></li>
+<li><p>Los procedimientos para recibir y tramitar quejas relacionadas con posibles situaciones de acoso laboral.</p></li>
+<li><p>Las medidas preventivas y correctivas para mejorar la convivencia en el trabajo.</p></li>
+</ul>
+<p>Esta resolución derogó las Resoluciones 652 y 1356 de 2012, por lo que es importante utilizar la nueva disposición como referencia vigente.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe contar con un Comité de Convivencia Laboral que atienda situaciones de conflictos, intimidación, malos tratos o posibles conductas de acoso entre desarrolladores, supervisores y demás colaboradores, tanto en las instalaciones como en las interacciones laborales virtuales.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-11" data-text="nombre y explique las modalidades de acoso laboral que se expresan en la ley 1010 de 2006.  la ley 1010 de 2006 establece seis modalidades generales de acoso laboral: 
+ 
+  maltrato laboral  
+ 
+ son actos de violencia física o moral, expresiones ofensivas, insultos, humillaciones o comportamientos que afectan la dignidad, autoestima e integridad del trabajador. 
+  ejemplo:  un líder de desarrollo insulta públicamente a un programador y lo humilla constantemente por cometer errores en el código. 
+ 
+  persecución laboral  
+ 
+ consiste en conductas reiteradas o arbitrarias que buscan provocar la renuncia del trabajador mediante descalificaciones, exceso de trabajo o cambios injustificados de horario. 
+  ejemplo:  un supervisor asigna constantemente tareas excesivas a un desarrollador, establece plazos imposibles y cambia sus horarios sin justificación. 
+ 
+  discriminación laboral  
+ 
+ consiste en dar un trato diferenciado injustificado a un trabajador por razones de raza, género, origen familiar o nacional, religión, preferencia política, situación social u otras condiciones protegidas por la ley. 
+  ejemplo:  una empresa niega oportunidades de ascenso a una desarrolladora por razón de su género, a pesar de cumplir los requisitos profesionales. 
+ 
+  entorpecimiento laboral  
+ 
+ son acciones destinadas a obstaculizar el cumplimiento de las funciones del trabajador, dificultando su desempeño o perjudicando su trabajo. 
+  ejemplo:  un compañero bloquea intencionalmente el acceso de un programador a los repositorios y herramientas necesarias para completar un proyecto. 
+ 
+  inequidad laboral  
+ 
+ consiste en asignar funciones o responsabilidades que menosprecian al trabajador o desconocen injustificadamente su capacidad y formación profesional. 
+  ejemplo:  un ingeniero de software con experiencia es asignado repetidamente a tareas que no corresponden a su cargo, con el propósito de desvalorizar su capacidad profesional. 
+ 
+  desprotección laboral  
+ 
+ consiste en asignar funciones sin proporcionar las condiciones de seguridad necesarias para proteger la integridad del trabajador. 
+  ejemplo:  un técnico recibe la orden de realizar mantenimiento eléctrico en la sala de servidores sin capacitación, herramientas adecuadas ni elementos de protección necesarios. 
+  aplicación en technova:  la empresa debe promover el respeto, la igualdad, la comunicación asertiva y las condiciones laborales dignas, utilizando el comité de convivencia laboral como mecanismo preventivo. 
+">
+          <summary><span class="legal-num">11</span><span class="legal-q">Nombre y explique las modalidades de acoso laboral que se expresan en la Ley 1010 de 2006.</span></summary>
+          <div class="legal-body">
+<p>La Ley 1010 de 2006 establece seis modalidades generales de acoso laboral:</p>
+<ol type="I">
+<li><strong>Maltrato laboral</strong></li>
+</ol>
+<p>Son actos de violencia física o moral, expresiones ofensivas, insultos, humillaciones o comportamientos que afectan la dignidad, autoestima e integridad del trabajador.</p>
+<p><em>Ejemplo:</em> Un líder de desarrollo insulta públicamente a un programador y lo humilla constantemente por cometer errores en el código.</p>
+<ol start="2" type="I">
+<li><strong>Persecución laboral</strong></li>
+</ol>
+<p>Consiste en conductas reiteradas o arbitrarias que buscan provocar la renuncia del trabajador mediante descalificaciones, exceso de trabajo o cambios injustificados de horario.</p>
+<p><em>Ejemplo:</em> Un supervisor asigna constantemente tareas excesivas a un desarrollador, establece plazos imposibles y cambia sus horarios sin justificación.</p>
+<ol start="3" type="I">
+<li><strong>Discriminación laboral</strong></li>
+</ol>
+<p>Consiste en dar un trato diferenciado injustificado a un trabajador por razones de raza, género, origen familiar o nacional, religión, preferencia política, situación social u otras condiciones protegidas por la ley.</p>
+<p><em>Ejemplo:</em> Una empresa niega oportunidades de ascenso a una desarrolladora por razón de su género, a pesar de cumplir los requisitos profesionales.</p>
+<ol start="4" type="I">
+<li><strong>Entorpecimiento laboral</strong></li>
+</ol>
+<p>Son acciones destinadas a obstaculizar el cumplimiento de las funciones del trabajador, dificultando su desempeño o perjudicando su trabajo.</p>
+<p><em>Ejemplo:</em> Un compañero bloquea intencionalmente el acceso de un programador a los repositorios y herramientas necesarias para completar un proyecto.</p>
+<ol start="22" type="A">
+<li><strong>Inequidad laboral</strong></li>
+</ol>
+<p>Consiste en asignar funciones o responsabilidades que menosprecian al trabajador o desconocen injustificadamente su capacidad y formación profesional.</p>
+<p><em>Ejemplo:</em> Un ingeniero de software con experiencia es asignado repetidamente a tareas que no corresponden a su cargo, con el propósito de desvalorizar su capacidad profesional.</p>
+<ol start="6" type="I">
+<li><strong>Desprotección laboral</strong></li>
+</ol>
+<p>Consiste en asignar funciones sin proporcionar las condiciones de seguridad necesarias para proteger la integridad del trabajador.</p>
+<p><em>Ejemplo:</em> Un técnico recibe la orden de realizar mantenimiento eléctrico en la sala de servidores sin capacitación, herramientas adecuadas ni elementos de protección necesarios.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe promover el respeto, la igualdad, la comunicación asertiva y las condiciones laborales dignas, utilizando el Comité de Convivencia Laboral como mecanismo preventivo.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-12" data-text="de acuerdo con la resolución 1401 de 2007 y la ley 1562 de 2012, defina incidente, accidente de trabajo y enfermedad laboral.   incidente de trabajo:  
+ es un suceso ocurrido durante el trabajo o en relación con este que tuvo el potencial de convertirse en un accidente, pero que no produjo lesiones ni daños a la salud de los trabajadores. 
+  ejemplo:  un técnico tropieza con un cable de red en la oficina, pero logra recuperar el equilibrio y no sufre ninguna lesión. 
+  accidente de trabajo:  
+ es todo suceso repentino que ocurre por causa o con ocasión del trabajo y que produce una lesión orgánica, perturbación funcional o psiquiátrica, invalidez o muerte. 
+  ejemplo:  un técnico de soporte recibe una descarga eléctrica mientras realiza mantenimiento a un equipo de la sala de servidores y sufre una lesión. 
+  enfermedad laboral:  
+ es aquella enfermedad contraída como resultado de la exposición a factores de riesgo inherentes a la actividad laboral o al medio en el que el trabajador se ha visto obligado a trabajar. 
+  ejemplo:  un desarrollador presenta una enfermedad musculoesquelética asociada a la exposición prolongada a posturas inadecuadas y movimientos repetitivos, cuyo origen laboral debe determinarse mediante el proceso correspondiente. 
+ fuentes: resolución 1401 de 2007 y ley 1562 de 2012, artículos 3 y 4. 
+">
+          <summary><span class="legal-num">12</span><span class="legal-q">De acuerdo con la Resolución 1401 de 2007 y la Ley 1562 de 2012, defina incidente, accidente de trabajo y enfermedad laboral.</span></summary>
+          <div class="legal-body">
+<p><strong>Incidente de trabajo:</strong></p>
+<p>Es un suceso ocurrido durante el trabajo o en relación con este que tuvo el potencial de convertirse en un accidente, pero que no produjo lesiones ni daños a la salud de los trabajadores.</p>
+<p><em>Ejemplo:</em> Un técnico tropieza con un cable de red en la oficina, pero logra recuperar el equilibrio y no sufre ninguna lesión.</p>
+<p><strong>Accidente de trabajo:</strong></p>
+<p>Es todo suceso repentino que ocurre por causa o con ocasión del trabajo y que produce una lesión orgánica, perturbación funcional o psiquiátrica, invalidez o muerte.</p>
+<p><em>Ejemplo:</em> Un técnico de soporte recibe una descarga eléctrica mientras realiza mantenimiento a un equipo de la sala de servidores y sufre una lesión.</p>
+<p><strong>Enfermedad laboral:</strong></p>
+<p>Es aquella enfermedad contraída como resultado de la exposición a factores de riesgo inherentes a la actividad laboral o al medio en el que el trabajador se ha visto obligado a trabajar.</p>
+<p><em>Ejemplo:</em> Un desarrollador presenta una enfermedad musculoesquelética asociada a la exposición prolongada a posturas inadecuadas y movimientos repetitivos, cuyo origen laboral debe determinarse mediante el proceso correspondiente.</p>
+<p class="fuente">Fuentes: Resolución 1401 de 2007 y Ley 1562 de 2012, artículos 3 y 4.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-13" data-text="¿quiénes deben estar afiliados al sistema general de riesgos laborales?  de acuerdo con la ley 1562 de 2012 y las disposiciones reglamentarias, deben estar afiliados obligatoriamente, entre otros: 
+ 
+  los trabajadores dependientes vinculados mediante contrato de trabajo.  
+  las personas vinculadas mediante contratos de prestación de servicios de carácter civil, comercial o administrativo, con duración superior a un mes y que cumplan las condiciones legales de afiliación.  
+  los trabajadores independientes que desempeñen actividades de alto riesgo, de acuerdo con la normatividad.  
+  los estudiantes que deban estar afiliados al sistema general de riesgos laborales porque realizan prácticas o actividades que implican riesgos ocupacionales y cumplen las condiciones legales.  
+  los trabajadores asociados a cooperativas y precooperativas de trabajo asociado, conforme a las disposiciones aplicables.  
+ 
+  aplicación en technova:  la empresa debe garantizar la afiliación a una arl de todos sus empleados dependientes, incluidos programadores, diseñadores, técnicos de soporte y personal administrativo. también debe verificar las obligaciones de afiliación de los contratistas y demás personas que desarrollen actividades dentro de la organización. 
+">
+          <summary><span class="legal-num">13</span><span class="legal-q">¿Quiénes deben estar afiliados al Sistema General de Riesgos Laborales?</span></summary>
+          <div class="legal-body">
+<p>De acuerdo con la Ley 1562 de 2012 y las disposiciones reglamentarias, deben estar afiliados obligatoriamente, entre otros:</p>
+<ol type="1">
+<li><p>Los trabajadores dependientes vinculados mediante contrato de trabajo.</p></li>
+<li><p>Las personas vinculadas mediante contratos de prestación de servicios de carácter civil, comercial o administrativo, con duración superior a un mes y que cumplan las condiciones legales de afiliación.</p></li>
+<li><p>Los trabajadores independientes que desempeñen actividades de alto riesgo, de acuerdo con la normatividad.</p></li>
+<li><p>Los estudiantes que deban estar afiliados al Sistema General de Riesgos Laborales porque realizan prácticas o actividades que implican riesgos ocupacionales y cumplen las condiciones legales.</p></li>
+<li><p>Los trabajadores asociados a cooperativas y precooperativas de trabajo asociado, conforme a las disposiciones aplicables.</p></li>
+</ol>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe garantizar la afiliación a una ARL de todos sus empleados dependientes, incluidos programadores, diseñadores, técnicos de soporte y personal administrativo. También debe verificar las obligaciones de afiliación de los contratistas y demás personas que desarrollen actividades dentro de la organización.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-14" data-text="según la normatividad, ¿cuándo se considera accidente de trabajo? incluya su aplicación en trabajo en casa o teletrabajo.  según el artículo 3 de la ley 1562 de 2012, se considera accidente de trabajo todo suceso repentino que ocurra por causa o con ocasión del trabajo y produzca una lesión, alteración funcional o psiquiátrica, invalidez o muerte. 
+ también se consideran accidentes de trabajo los siguientes casos: 
+ 
+  los que ocurren durante la ejecución de órdenes del empleador o contratante, incluso fuera del lugar y horario habitual de trabajo.  
+  los que suceden durante el traslado entre la residencia y el lugar de trabajo, cuando el transporte es suministrado por el empleador.  
+  los ocurridos durante el ejercicio de funciones sindicales, cuando se cumple dicha función.  
+  los que suceden durante actividades recreativas, deportivas o culturales realizadas por cuenta o en representación del empleador, en los términos legales.  
+ 
+  aplicación en trabajo en casa y teletrabajo:  
+ los accidentes que ocurren durante el desarrollo de las actividades laborales desde el lugar autorizado para trabajar pueden ser considerados accidentes de trabajo cuando existe relación directa con las funciones y se cumplen los requisitos legales. 
+ ejemplos: 
+ 
+  un desarrollador que trabaja desde su vivienda sufre una descarga eléctrica al conectar un equipo necesario para desarrollar sus actividades laborales.  
+  un trabajador se lesiona al realizar una actividad que le fue ordenada por su empleador durante su jornada laboral.  
+  un empleado sufre una caída mientras realiza actividades laborales en el espacio de trabajo establecido en su vivienda.  
+ 
+ es importante aclarar que no todo accidente ocurrido dentro de la vivienda durante el horario laboral se considera automáticamente accidente de trabajo. debe existir relación con la actividad laboral y analizarse las circunstancias del suceso. 
+  aplicación en technova:  la empresa debe informar a sus trabajadores remotos sobre los peligros de sus espacios de trabajo, promover condiciones ergonómicas y eléctricas seguras y establecer mecanismos para reportar incidentes y accidentes a la arl. 
+">
+          <summary><span class="legal-num">14</span><span class="legal-q">Según la normatividad, ¿cuándo se considera accidente de trabajo? Incluya su aplicación en trabajo en casa o teletrabajo.</span></summary>
+          <div class="legal-body">
+<p>Según el artículo 3 de la Ley 1562 de 2012, se considera accidente de trabajo todo suceso repentino que ocurra por causa o con ocasión del trabajo y produzca una lesión, alteración funcional o psiquiátrica, invalidez o muerte.</p>
+<p>También se consideran accidentes de trabajo los siguientes casos:</p>
+<ul>
+<li><p>Los que ocurren durante la ejecución de órdenes del empleador o contratante, incluso fuera del lugar y horario habitual de trabajo.</p></li>
+<li><p>Los que suceden durante el traslado entre la residencia y el lugar de trabajo, cuando el transporte es suministrado por el empleador.</p></li>
+<li><p>Los ocurridos durante el ejercicio de funciones sindicales, cuando se cumple dicha función.</p></li>
+<li><p>Los que suceden durante actividades recreativas, deportivas o culturales realizadas por cuenta o en representación del empleador, en los términos legales.</p></li>
+</ul>
+<p class="aplicacion"><strong>Aplicación en trabajo en casa y teletrabajo:</strong></p>
+<p>Los accidentes que ocurren durante el desarrollo de las actividades laborales desde el lugar autorizado para trabajar pueden ser considerados accidentes de trabajo cuando existe relación directa con las funciones y se cumplen los requisitos legales.</p>
+<p>Ejemplos:</p>
+<ul>
+<li><p>Un desarrollador que trabaja desde su vivienda sufre una descarga eléctrica al conectar un equipo necesario para desarrollar sus actividades laborales.</p></li>
+<li><p>Un trabajador se lesiona al realizar una actividad que le fue ordenada por su empleador durante su jornada laboral.</p></li>
+<li><p>Un empleado sufre una caída mientras realiza actividades laborales en el espacio de trabajo establecido en su vivienda.</p></li>
+</ul>
+<p>Es importante aclarar que no todo accidente ocurrido dentro de la vivienda durante el horario laboral se considera automáticamente accidente de trabajo. Debe existir relación con la actividad laboral y analizarse las circunstancias del suceso.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe informar a sus trabajadores remotos sobre los peligros de sus espacios de trabajo, promover condiciones ergonómicas y eléctricas seguras y establecer mecanismos para reportar incidentes y accidentes a la ARL.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-15" data-text="nombre las prestaciones asistenciales a las que tiene derecho un trabajador que sufre un accidente de trabajo o una enfermedad laboral.  de acuerdo con el artículo 5 del decreto ley 1295 de 1994, el trabajador tiene derecho a las siguientes prestaciones asistenciales: 
+ 
+   asistencia médica:  atención por profesionales de la salud para evaluar y tratar las lesiones o enfermedades.  
+   atención quirúrgica:  procedimientos quirúrgicos necesarios para tratar las lesiones ocasionadas.  
+   atención terapéutica:  tratamientos médicos para recuperar la salud y funcionalidad.  
+   atención farmacéutica:  suministro de medicamentos requeridos para el tratamiento.  
+   servicios de hospitalización:  atención hospitalaria cuando la condición médica lo requiera.  
+   servicios odontológicos:  atención dental relacionada con el accidente o enfermedad laboral.  
+   suministro de medicamentos:  entrega de los medicamentos necesarios para la recuperación.  
+   servicios auxiliares de diagnóstico y tratamiento:  exámenes, radiografías, pruebas y procedimientos médicos.  
+   prótesis y órtesis:  suministro, reparación o reposición cuando sea necesario según el criterio médico y de rehabilitación.  
+   rehabilitación física y profesional:  tratamientos y procesos que permitan recuperar capacidades y facilitar el retorno al trabajo.  
+   gastos de traslado:  transporte necesario para recibir los servicios de atención médica, en condiciones normales.  
+ 
+  aplicación en technova:  si un técnico sufre una lesión durante el mantenimiento de un servidor, la arl debe garantizar las prestaciones asistenciales que correspondan, incluyendo atención médica, medicamentos y rehabilitación. 
+">
+          <summary><span class="legal-num">15</span><span class="legal-q">Nombre las prestaciones asistenciales a las que tiene derecho un trabajador que sufre un accidente de trabajo o una enfermedad laboral.</span></summary>
+          <div class="legal-body">
+<p>De acuerdo con el artículo 5 del Decreto Ley 1295 de 1994, el trabajador tiene derecho a las siguientes prestaciones asistenciales:</p>
+<ol type="1">
+<li><p><strong>Asistencia médica:</strong> Atención por profesionales de la salud para evaluar y tratar las lesiones o enfermedades.</p></li>
+<li><p><strong>Atención quirúrgica:</strong> Procedimientos quirúrgicos necesarios para tratar las lesiones ocasionadas.</p></li>
+<li><p><strong>Atención terapéutica:</strong> Tratamientos médicos para recuperar la salud y funcionalidad.</p></li>
+<li><p><strong>Atención farmacéutica:</strong> Suministro de medicamentos requeridos para el tratamiento.</p></li>
+<li><p><strong>Servicios de hospitalización:</strong> Atención hospitalaria cuando la condición médica lo requiera.</p></li>
+<li><p><strong>Servicios odontológicos:</strong> Atención dental relacionada con el accidente o enfermedad laboral.</p></li>
+<li><p><strong>Suministro de medicamentos:</strong> Entrega de los medicamentos necesarios para la recuperación.</p></li>
+<li><p><strong>Servicios auxiliares de diagnóstico y tratamiento:</strong> Exámenes, radiografías, pruebas y procedimientos médicos.</p></li>
+<li><p><strong>Prótesis y órtesis:</strong> Suministro, reparación o reposición cuando sea necesario según el criterio médico y de rehabilitación.</p></li>
+<li><p><strong>Rehabilitación física y profesional:</strong> Tratamientos y procesos que permitan recuperar capacidades y facilitar el retorno al trabajo.</p></li>
+<li><p><strong>Gastos de traslado:</strong> Transporte necesario para recibir los servicios de atención médica, en condiciones normales.</p></li>
+</ol>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> Si un técnico sufre una lesión durante el mantenimiento de un servidor, la ARL debe garantizar las prestaciones asistenciales que correspondan, incluyendo atención médica, medicamentos y rehabilitación.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-16" data-text="nombre y explique las prestaciones económicas a las que tiene derecho un trabajador que sufre un accidente de trabajo o una enfermedad laboral.  según el artículo 7 del decreto ley 1295 de 1994 y las disposiciones posteriores, existen cinco prestaciones económicas principales: 
+ 
+  subsidio por incapacidad temporal  
+ 
+ es el pago económico que recibe el trabajador cuando no puede desempeñar temporalmente sus actividades laborales debido a un accidente de trabajo o enfermedad laboral. 
+ en general, corresponde al 100 % del ingreso base de cotización, desde el día siguiente al accidente de trabajo o al inicio de la incapacidad por enfermedad laboral, conforme a las reglas legales. 
+  ejemplo:  un técnico de technova sufre una lesión en la mano durante una actividad de mantenimiento y recibe una incapacidad médica de 15 días. la arl reconoce el subsidio correspondiente. 
+ 
+  indemnización por incapacidad permanente parcial  
+ 
+ es una compensación económica que recibe el trabajador cuando presenta una disminución definitiva de su capacidad laboral igual o superior al 5 % e inferior al 50 %. 
+  ejemplo:  un trabajador sufre una lesión permanente en una mano que disminuye parcialmente su capacidad laboral, pero no le impide continuar trabajando. 
+ 
+  pensión de invalidez  
+ 
+ es una prestación económica reconocida cuando el trabajador presenta una pérdida de capacidad laboral del 50 % o más, como consecuencia de un accidente de trabajo o enfermedad laboral, de acuerdo con los requisitos legales. 
+  ejemplo:  un técnico sufre un accidente laboral grave que le ocasiona una pérdida de capacidad laboral del 60 % y cumple las condiciones para recibir la pensión de invalidez. 
+ 
+  pensión de sobrevivientes  
+ 
+ es la prestación económica que reciben los beneficiarios legales de un trabajador afiliado que fallece como consecuencia de un accidente de trabajo o enfermedad laboral. 
+  ejemplo:  si un trabajador fallece debido a un accidente laboral, sus beneficiarios legales podrán tener derecho a la pensión de sobrevivientes. 
+ 
+  auxilio funerario  
+ 
+ es una prestación económica destinada a cubrir los gastos funerarios de un afiliado o pensionado que fallece por causa de un accidente de trabajo o enfermedad laboral, según las condiciones legales. 
+  ejemplo:  si un trabajador afiliado fallece como consecuencia de un accidente laboral, la persona que demuestre haber asumido los gastos funerarios podrá solicitar el reconocimiento del auxilio correspondiente. 
+  importancia para technova:  estas prestaciones permiten garantizar protección económica al trabajador y a su familia frente a las consecuencias de accidentes y enfermedades relacionadas con el trabajo. 
+ fuentes: decreto ley 1295 de 1994, artículo 7, y ley 1562 de 2012. 
+">
+          <summary><span class="legal-num">16</span><span class="legal-q">Nombre y explique las prestaciones económicas a las que tiene derecho un trabajador que sufre un accidente de trabajo o una enfermedad laboral.</span></summary>
+          <div class="legal-body">
+<p>Según el artículo 7 del Decreto Ley 1295 de 1994 y las disposiciones posteriores, existen cinco prestaciones económicas principales:</p>
+<ol type="I">
+<li><strong>Subsidio por incapacidad temporal</strong></li>
+</ol>
+<p>Es el pago económico que recibe el trabajador cuando no puede desempeñar temporalmente sus actividades laborales debido a un accidente de trabajo o enfermedad laboral.</p>
+<p>En general, corresponde al 100 % del ingreso base de cotización, desde el día siguiente al accidente de trabajo o al inicio de la incapacidad por enfermedad laboral, conforme a las reglas legales.</p>
+<p><em>Ejemplo:</em> Un técnico de TechNova sufre una lesión en la mano durante una actividad de mantenimiento y recibe una incapacidad médica de 15 días. La ARL reconoce el subsidio correspondiente.</p>
+<ol start="2" type="I">
+<li><strong>Indemnización por incapacidad permanente parcial</strong></li>
+</ol>
+<p>Es una compensación económica que recibe el trabajador cuando presenta una disminución definitiva de su capacidad laboral igual o superior al 5 % e inferior al 50 %.</p>
+<p><em>Ejemplo:</em> Un trabajador sufre una lesión permanente en una mano que disminuye parcialmente su capacidad laboral, pero no le impide continuar trabajando.</p>
+<ol start="3" type="I">
+<li><strong>Pensión de invalidez</strong></li>
+</ol>
+<p>Es una prestación económica reconocida cuando el trabajador presenta una pérdida de capacidad laboral del 50 % o más, como consecuencia de un accidente de trabajo o enfermedad laboral, de acuerdo con los requisitos legales.</p>
+<p><em>Ejemplo:</em> Un técnico sufre un accidente laboral grave que le ocasiona una pérdida de capacidad laboral del 60 % y cumple las condiciones para recibir la pensión de invalidez.</p>
+<ol start="4" type="I">
+<li><strong>Pensión de sobrevivientes</strong></li>
+</ol>
+<p>Es la prestación económica que reciben los beneficiarios legales de un trabajador afiliado que fallece como consecuencia de un accidente de trabajo o enfermedad laboral.</p>
+<p><em>Ejemplo:</em> Si un trabajador fallece debido a un accidente laboral, sus beneficiarios legales podrán tener derecho a la pensión de sobrevivientes.</p>
+<ol start="22" type="A">
+<li><strong>Auxilio funerario</strong></li>
+</ol>
+<p>Es una prestación económica destinada a cubrir los gastos funerarios de un afiliado o pensionado que fallece por causa de un accidente de trabajo o enfermedad laboral, según las condiciones legales.</p>
+<p><em>Ejemplo:</em> Si un trabajador afiliado fallece como consecuencia de un accidente laboral, la persona que demuestre haber asumido los gastos funerarios podrá solicitar el reconocimiento del auxilio correspondiente.</p>
+<p class="aplicacion"><strong>Importancia para TechNova:</strong> Estas prestaciones permiten garantizar protección económica al trabajador y a su familia frente a las consecuencias de accidentes y enfermedades relacionadas con el trabajo.</p>
+<p class="fuente">Fuentes: Decreto Ley 1295 de 1994, artículo 7, y Ley 1562 de 2012.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-17" data-text="¿cuál es el objeto de la resolución 1401 de 2007?  la resolución 1401 de 2007 tiene como objeto establecer las obligaciones y requisitos mínimos para realizar la investigación de incidentes y accidentes de trabajo. 
+ su finalidad es identificar las causas que originaron estos acontecimientos y establecer medidas correctivas y preventivas para evitar que vuelvan a ocurrir. 
+ esta resolución busca que las empresas no se limiten a registrar los accidentes, sino que investiguen sus causas y adopten acciones para mejorar las condiciones de seguridad. 
+  aplicación en technova:  si un técnico sufre un accidente eléctrico en la sala de servidores, la empresa debe investigar lo ocurrido, identificar las causas, establecer responsabilidades preventivas y adoptar medidas para evitar que el accidente se repita. 
+">
+          <summary><span class="legal-num">17</span><span class="legal-q">¿Cuál es el objeto de la Resolución 1401 de 2007?</span></summary>
+          <div class="legal-body">
+<p>La Resolución 1401 de 2007 tiene como objeto establecer las obligaciones y requisitos mínimos para realizar la investigación de incidentes y accidentes de trabajo.</p>
+<p>Su finalidad es identificar las causas que originaron estos acontecimientos y establecer medidas correctivas y preventivas para evitar que vuelvan a ocurrir.</p>
+<p>Esta resolución busca que las empresas no se limiten a registrar los accidentes, sino que investiguen sus causas y adopten acciones para mejorar las condiciones de seguridad.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> Si un técnico sufre un accidente eléctrico en la sala de servidores, la empresa debe investigar lo ocurrido, identificar las causas, establecer responsabilidades preventivas y adoptar medidas para evitar que el accidente se repita.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-18" data-text="realice un resumen del artículo 6 al artículo 10 de la resolución 1401 de 2007.  los artículos 6 al 10 establecen las disposiciones relacionadas con la metodología de investigación, el equipo responsable, la investigación de eventos y la elaboración del informe. 
+  artículo 6. metodología de investigación  
+ establece que la empresa puede utilizar la metodología de investigación que mejor se adapte a sus actividades económicas, características y necesidades técnicas, siempre que permita identificar las causas de los incidentes y accidentes y facilite la prevención. 
+  ejemplo:  technova puede utilizar el análisis de causas para investigar una descarga eléctrica ocurrida durante el mantenimiento de un servidor. 
+  artículo 7. equipo investigador  
+ establece que la empresa debe conformar un equipo encargado de investigar los incidentes y accidentes de trabajo. como mínimo debe estar integrado por: 
+ 
+  el jefe inmediato o supervisor del trabajador accidentado o del área donde ocurrió el incidente.  
+  un representante del copasst o el vigía de sst, según corresponda.  
+  el responsable del desarrollo del programa de salud ocupacional, actualmente sg-sst.  
+ 
+ cuando el accidente sea grave o produzca la muerte, debe participar un profesional con licencia en sst, además del personal encargado del diseño de normas, procesos o mantenimiento. 
+  ejemplo:  en technova, un accidente ocurrido durante el mantenimiento de una ups debe ser investigado por el supervisor, un representante del copasst y el responsable del sg-sst. 
+  artículo 8. investigación de accidentes e incidentes ocurridos a trabajadores no vinculados mediante contrato de trabajo  
+ establece que cuando el accidente involucre trabajadores en misión, asociados a cooperativas o trabajadores independientes, la responsabilidad de la investigación corresponde también a las empresas o contratantes involucrados, según cada situación. 
+  ejemplo:  si un técnico contratista sufre un accidente mientras realiza mantenimiento en technova, tanto la empresa contratante como la empresa o persona responsable de la vinculación deben cumplir las responsabilidades de investigación que les correspondan. 
+  artículo 9. contenido del informe de investigación  
+ establece la información que debe contener el informe de investigación, incluyendo: 
+ 
+  datos de la empresa y del trabajador.  
+  información relacionada con el accidente o incidente.  
+  tipo y características de la lesión, cuando exista.  
+  parte del cuerpo afectada.  
+  agente y mecanismo del accidente.  
+  lugar exacto donde ocurrió.  
+  descripción de los hechos.  
+  análisis de las causas.  
+  conclusiones y medidas correctivas.  
+ 
+  ejemplo:  en technova, el informe de un accidente eléctrico debe identificar el equipo involucrado, las condiciones de la instalación, las actividades realizadas y las medidas necesarias para prevenir nuevos accidentes. 
+  artículo 10. descripción del accidente o incidente  
+ establece que el informe debe contener una descripción clara, completa y detallada de los hechos. debe incluir información sobre cuándo, dónde, cómo y por qué ocurrió el evento, qué actividad realizaba el trabajador y quiénes estaban presentes. 
+ para obtener esta información pueden utilizarse entrevistas, inspecciones del lugar, fotografías, videos, diagramas y revisión de documentos. 
+  ejemplo:  si un trabajador tropieza con un cable de red, technova debe documentar el lugar del incidente, las condiciones del cableado, la actividad que realizaba el trabajador y los testimonios de las personas presentes. 
+  conclusión de los artículos 6 al 10:  
+ estos artículos permiten establecer un procedimiento organizado para investigar incidentes y accidentes laborales. su aplicación ayuda a identificar las causas de los eventos, determinar las medidas correctivas y fortalecer la prevención dentro de las empresas. 
+">
+          <summary><span class="legal-num">18</span><span class="legal-q">Realice un resumen del artículo 6 al artículo 10 de la Resolución 1401 de 2007.</span></summary>
+          <div class="legal-body">
+<p>Los artículos 6 al 10 establecen las disposiciones relacionadas con la metodología de investigación, el equipo responsable, la investigación de eventos y la elaboración del informe.</p>
+<p><strong>Artículo 6. Metodología de investigación</strong></p>
+<p>Establece que la empresa puede utilizar la metodología de investigación que mejor se adapte a sus actividades económicas, características y necesidades técnicas, siempre que permita identificar las causas de los incidentes y accidentes y facilite la prevención.</p>
+<p><em>Ejemplo:</em> TechNova puede utilizar el análisis de causas para investigar una descarga eléctrica ocurrida durante el mantenimiento de un servidor.</p>
+<p><strong>Artículo 7. Equipo investigador</strong></p>
+<p>Establece que la empresa debe conformar un equipo encargado de investigar los incidentes y accidentes de trabajo. Como mínimo debe estar integrado por:</p>
+<ul>
+<li><p>El jefe inmediato o supervisor del trabajador accidentado o del área donde ocurrió el incidente.</p></li>
+<li><p>Un representante del COPASST o el Vigía de SST, según corresponda.</p></li>
+<li><p>El responsable del desarrollo del programa de salud ocupacional, actualmente SG-SST.</p></li>
+</ul>
+<p>Cuando el accidente sea grave o produzca la muerte, debe participar un profesional con licencia en SST, además del personal encargado del diseño de normas, procesos o mantenimiento.</p>
+<p><em>Ejemplo:</em> En TechNova, un accidente ocurrido durante el mantenimiento de una UPS debe ser investigado por el supervisor, un representante del COPASST y el responsable del SG-SST.</p>
+<p><strong>Artículo 8. Investigación de accidentes e incidentes ocurridos a trabajadores no vinculados mediante contrato de trabajo</strong></p>
+<p>Establece que cuando el accidente involucre trabajadores en misión, asociados a cooperativas o trabajadores independientes, la responsabilidad de la investigación corresponde también a las empresas o contratantes involucrados, según cada situación.</p>
+<p><em>Ejemplo:</em> Si un técnico contratista sufre un accidente mientras realiza mantenimiento en TechNova, tanto la empresa contratante como la empresa o persona responsable de la vinculación deben cumplir las responsabilidades de investigación que les correspondan.</p>
+<p><strong>Artículo 9. Contenido del informe de investigación</strong></p>
+<p>Establece la información que debe contener el informe de investigación, incluyendo:</p>
+<ul>
+<li><p>Datos de la empresa y del trabajador.</p></li>
+<li><p>Información relacionada con el accidente o incidente.</p></li>
+<li><p>Tipo y características de la lesión, cuando exista.</p></li>
+<li><p>Parte del cuerpo afectada.</p></li>
+<li><p>Agente y mecanismo del accidente.</p></li>
+<li><p>Lugar exacto donde ocurrió.</p></li>
+<li><p>Descripción de los hechos.</p></li>
+<li><p>Análisis de las causas.</p></li>
+<li><p>Conclusiones y medidas correctivas.</p></li>
+</ul>
+<p><em>Ejemplo:</em> En TechNova, el informe de un accidente eléctrico debe identificar el equipo involucrado, las condiciones de la instalación, las actividades realizadas y las medidas necesarias para prevenir nuevos accidentes.</p>
+<p><strong>Artículo 10. Descripción del accidente o incidente</strong></p>
+<p>Establece que el informe debe contener una descripción clara, completa y detallada de los hechos. Debe incluir información sobre cuándo, dónde, cómo y por qué ocurrió el evento, qué actividad realizaba el trabajador y quiénes estaban presentes.</p>
+<p>Para obtener esta información pueden utilizarse entrevistas, inspecciones del lugar, fotografías, videos, diagramas y revisión de documentos.</p>
+<p><em>Ejemplo:</em> Si un trabajador tropieza con un cable de red, TechNova debe documentar el lugar del incidente, las condiciones del cableado, la actividad que realizaba el trabajador y los testimonios de las personas presentes.</p>
+<p><strong>Conclusión de los artículos 6 al 10:</strong></p>
+<p>Estos artículos permiten establecer un procedimiento organizado para investigar incidentes y accidentes laborales. Su aplicación ayuda a identificar las causas de los eventos, determinar las medidas correctivas y fortalecer la prevención dentro de las empresas.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-19" data-text="¿cuál es el objeto de la resolución 0312 de 2019?  la resolución 0312 del 13 de febrero de 2019, expedida por el ministerio del trabajo, tiene como objeto establecer los  estándares mínimos del sistema de gestión de seguridad y salud en el trabajo (sg-sst)  que deben cumplir los empleadores y contratantes en colombia. 
+ estos estándares corresponden a requisitos, normas y procedimientos obligatorios que permiten verificar que las empresas cuentan con las condiciones básicas para desarrollar adecuadamente su sistema de gestión de sst. 
+ la resolución establece diferentes requisitos según: 
+ 
+  el número de trabajadores.  
+  la actividad económica de la empresa.  
+  la clase de riesgo laboral.  
+  las características de las actividades desarrolladas.  
+ 
+ su finalidad es promover la prevención de accidentes y enfermedades laborales, garantizar condiciones de trabajo seguras y fomentar la mejora continua del sg-sst. 
+  aplicación en technova:  la empresa debe implementar los estándares mínimos que le correspondan, teniendo en cuenta sus 50 trabajadores y los riesgos asociados al desarrollo de software, el trabajo frente a pantallas, las instalaciones eléctricas y el mantenimiento de servidores. 
+">
+          <summary><span class="legal-num">19</span><span class="legal-q">¿Cuál es el objeto de la Resolución 0312 de 2019?</span></summary>
+          <div class="legal-body">
+<p>La Resolución 0312 del 13 de febrero de 2019, expedida por el Ministerio del Trabajo, tiene como objeto establecer los <strong>Estándares Mínimos del Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST)</strong> que deben cumplir los empleadores y contratantes en Colombia.</p>
+<p>Estos estándares corresponden a requisitos, normas y procedimientos obligatorios que permiten verificar que las empresas cuentan con las condiciones básicas para desarrollar adecuadamente su Sistema de Gestión de SST.</p>
+<p>La resolución establece diferentes requisitos según:</p>
+<ul>
+<li><p>El número de trabajadores.</p></li>
+<li><p>La actividad económica de la empresa.</p></li>
+<li><p>La clase de riesgo laboral.</p></li>
+<li><p>Las características de las actividades desarrolladas.</p></li>
+</ul>
+<p>Su finalidad es promover la prevención de accidentes y enfermedades laborales, garantizar condiciones de trabajo seguras y fomentar la mejora continua del SG-SST.</p>
+<p class="aplicacion"><strong>Aplicación en TechNova:</strong> La empresa debe implementar los estándares mínimos que le correspondan, teniendo en cuenta sus 50 trabajadores y los riesgos asociados al desarrollo de software, el trabajo frente a pantallas, las instalaciones eléctricas y el mantenimiento de servidores.</p>
+
+          </div>
+        </details>
+        <details class="legal-item" id="legal-20" data-text="¿cuáles son los estándares mínimos que debe cumplir una empresa de acuerdo con los artículos 3, 4, 9, 10, 16 y 17 de la resolución 0312 de 2019? indique cuál grupo aplica a su empresa ficticia base según el número de trabajadores.  la resolución 0312 de 2019 establece diferentes grupos de estándares mínimos dependiendo del tamaño de la empresa y su clasificación de riesgo. 
+ para comprender su aplicación, se deben tener en cuenta los siguientes artículos: 
+  artículo 3. empresas con diez (10) o menos trabajadores clasificadas en riesgo i, ii o iii.  
+ estas empresas deben cumplir con los siguientes estándares: 
+ 
+  asignación de una persona que diseñe el sg-sst con el perfil exigido por la norma.  
+  afiliación al sistema de seguridad social integral.  
+  capacitación en seguridad y salud en el trabajo.  
+  elaboración del plan anual de trabajo.  
+  realización de evaluaciones médicas ocupacionales.  
+  identificación de peligros, evaluación y valoración de riesgos.  
+  ejecución de medidas de prevención y control.  
+ 
+  artículo 4. responsabilidades de las administradoras de riesgos laborales para empresas con diez (10) o menos trabajadores.  
+ establece que las arl deben brindar asesoría, asistencia técnica y acompañamiento a las empresas para implementar los estándares mínimos. 
+ entre sus responsabilidades se encuentran: 
+ 
+  apoyar la identificación de peligros.  
+  capacitar en prevención de riesgos laborales.  
+  promover estilos de vida saludables.  
+  orientar la atención de emergencias.  
+  asesorar en la investigación de accidentes e incidentes.  
+  recomendar medidas de prevención y control.  
+ 
+  artículo 9. empresas de once (11) a cincuenta (50) trabajadores clasificadas en riesgo i, ii o iii.  
+ estas empresas deben cumplir con los siguientes estándares: 
+ 
+  asignación de una persona competente para diseñar el sg-sst.  
+  asignación de recursos económicos para el sistema.  
+  afiliación al sistema de seguridad social integral.  
+  conformación y funcionamiento del copasst.  
+  conformación y funcionamiento del comité de convivencia laboral.  
+  programa de capacitación en sst.  
+  política de seguridad y salud en el trabajo.  
+  plan anual de trabajo.  
+  archivo y retención documental.  
+  descripción sociodemográfica y diagnóstico de condiciones de salud.  
+  actividades de medicina del trabajo y prevención.  
+  evaluaciones médicas ocupacionales.  
+  restricciones y recomendaciones médico-laborales.  
+  reporte de accidentes de trabajo y enfermedades laborales.  
+  investigación de incidentes, accidentes y enfermedades laborales.  
+  identificación de peligros y evaluación de riesgos.  
+  mantenimiento periódico de instalaciones, equipos y herramientas.  
+  entrega de elementos de protección personal.  
+  plan de prevención, preparación y respuesta ante emergencias.  
+  conformación y capacitación de la brigada de emergencias.  
+  revisión anual por parte de la alta dirección.  
+ 
+  artículo 10. diseño e implementación del sg-sst para empresas de once (11) a cincuenta (50) trabajadores.  
+ establece quiénes están autorizados para diseñar e implementar el sg-sst en las empresas de este grupo. 
+ la actividad puede ser realizada por: 
+ 
+  tecnólogos en seguridad y salud en el trabajo con licencia vigente, mínimo dos años de experiencia certificada y curso virtual de 50 horas en sst.  
+  profesionales en sst y profesionales con posgrado en sst, con licencia vigente y el curso virtual de 50 horas.  
+ 
+  artículo 16. empresas de más de cincuenta (50) trabajadores clasificadas en riesgo i, ii, iii, iv o v y empresas de cincuenta (50) o menos trabajadores clasificadas en riesgo iv o v.  
+ estas empresas deben cumplir un conjunto más amplio de estándares, entre ellos: 
+ 
+  asignación de una persona competente para diseñar e implementar el sg-sst.  
+  asignación de recursos para el sistema.  
+  afiliación al sistema de seguridad social integral.  
+  conformación del copasst.  
+  conformación del comité de convivencia laboral.  
+  capacitación anual en sst.  
+  política y objetivos de sst.  
+  evaluación inicial del sg-sst.  
+  plan anual de trabajo.  
+  archivo y retención documental.  
+  rendición de cuentas.  
+  matriz legal actualizada.  
+  mecanismos de comunicación.  
+  gestión de adquisiciones y proveedores.  
+  gestión del cambio.  
+  identificación de peligros y valoración de riesgos.  
+  evaluaciones médicas ocupacionales.  
+  programas de vigilancia epidemiológica.  
+  reporte e investigación de accidentes y enfermedades laborales.  
+  inspecciones y mantenimiento de instalaciones.  
+  entrega de elementos de protección personal.  
+  plan de prevención y respuesta ante emergencias.  
+  brigada de emergencias.  
+  auditoría anual.  
+  revisión por parte de la alta dirección y seguimiento al sistema.  
+ 
+  artículo 17. diseño e implementación del sg-sst para empresas de más de cincuenta (50) trabajadores y empresas de cincuenta (50) o menos trabajadores clasificadas en riesgo iv o v.  
+ este artículo establece que el diseño e implementación del sg-sst debe estar a cargo de profesionales en sst o profesionales con posgrado en sst que cuenten con: 
+ 
+  licencia vigente en seguridad y salud en el trabajo.  
+  curso de capacitación virtual de 50 horas en sst.  
+ 
+ estos profesionales están facultados para asesorar, capacitar, ejecutar y diseñar el sg-sst conforme a las condiciones establecidas en la norma. 
+  ¿cuál grupo aplica a technova solutions s.a.s.?  
+ grupo aplicable: artículo 9 
+ para determinar el grupo aplicable, debemos recordar que technova solutions s.a.s. cuenta con aproximadamente 50 trabajadores y desarrolla actividades de programación, desarrollo de aplicaciones y servicios tecnológicos. 
+ para este ejercicio se asumirá que la empresa está clasificada en riesgo i, ii o iii, según la clasificación que corresponda a su actividad económica y afiliación ante la arl. 
+ por lo tanto, al tener exactamente 50 trabajadores, le corresponde cumplir los estándares establecidos en el  artículo 9 de la resolución 0312 de 2019 . 
+ el artículo 10 complementa esta clasificación al establecer quién puede diseñar e implementar el sg-sst. 
+ es importante aclarar que, si la empresa estuviera clasificada en riesgo iv o v, tendría que cumplir los estándares del artículo 16, aunque tuviera exactamente 50 trabajadores. 
+  aplicación práctica en technova:  
+ la empresa deberá: 
+ 
+  contar con una persona competente para diseñar el sg-sst.  
+  afiliar a todos sus trabajadores a salud, pensión y riesgos laborales.  
+  conformar el copasst y el comité de convivencia laboral.  
+  identificar los peligros presentes en las estaciones de desarrollo y sala de servidores.  
+  implementar medidas de prevención de riesgos biomecánicos, eléctricos y psicosociales.  
+  realizar evaluaciones médicas ocupacionales.  
+  capacitar a sus trabajadores en prevención de accidentes y enfermedades laborales.  
+  elaborar un plan de emergencias.  
+  investigar los incidentes y accidentes laborales.  
+  realizar mantenimiento periódico de las instalaciones y equipos.  
+  establecer un programa de pausas activas y promoción de hábitos saludables.  
+  garantizar que los trabajadores en teletrabajo también estén cubiertos por las actividades de prevención y gestión de riesgos.  
+ 
+">
+          <summary><span class="legal-num">20</span><span class="legal-q">¿Cuáles son los estándares mínimos que debe cumplir una empresa de acuerdo con los artículos 3, 4, 9, 10, 16 y 17 de la Resolución 0312 de 2019? Indique cuál grupo aplica a su empresa ficticia base según el número de trabajadores.</span></summary>
+          <div class="legal-body">
+<p>La Resolución 0312 de 2019 establece diferentes grupos de estándares mínimos dependiendo del tamaño de la empresa y su clasificación de riesgo.</p>
+<p>Para comprender su aplicación, se deben tener en cuenta los siguientes artículos:</p>
+<p><strong>Artículo 3. Empresas con diez (10) o menos trabajadores clasificadas en riesgo I, II o III.</strong></p>
+<p>Estas empresas deben cumplir con los siguientes estándares:</p>
+<ol type="1">
+<li><p>Asignación de una persona que diseñe el SG-SST con el perfil exigido por la norma.</p></li>
+<li><p>Afiliación al Sistema de Seguridad Social Integral.</p></li>
+<li><p>Capacitación en Seguridad y Salud en el Trabajo.</p></li>
+<li><p>Elaboración del Plan Anual de Trabajo.</p></li>
+<li><p>Realización de evaluaciones médicas ocupacionales.</p></li>
+<li><p>Identificación de peligros, evaluación y valoración de riesgos.</p></li>
+<li><p>Ejecución de medidas de prevención y control.</p></li>
+</ol>
+<p><strong>Artículo 4. Responsabilidades de las Administradoras de Riesgos Laborales para empresas con diez (10) o menos trabajadores.</strong></p>
+<p>Establece que las ARL deben brindar asesoría, asistencia técnica y acompañamiento a las empresas para implementar los estándares mínimos.</p>
+<p>Entre sus responsabilidades se encuentran:</p>
+<ul>
+<li><p>Apoyar la identificación de peligros.</p></li>
+<li><p>Capacitar en prevención de riesgos laborales.</p></li>
+<li><p>Promover estilos de vida saludables.</p></li>
+<li><p>Orientar la atención de emergencias.</p></li>
+<li><p>Asesorar en la investigación de accidentes e incidentes.</p></li>
+<li><p>Recomendar medidas de prevención y control.</p></li>
+</ul>
+<p><strong>Artículo 9. Empresas de once (11) a cincuenta (50) trabajadores clasificadas en riesgo I, II o III.</strong></p>
+<p>Estas empresas deben cumplir con los siguientes estándares:</p>
+<ol type="1">
+<li><p>Asignación de una persona competente para diseñar el SG-SST.</p></li>
+<li><p>Asignación de recursos económicos para el sistema.</p></li>
+<li><p>Afiliación al Sistema de Seguridad Social Integral.</p></li>
+<li><p>Conformación y funcionamiento del COPASST.</p></li>
+<li><p>Conformación y funcionamiento del Comité de Convivencia Laboral.</p></li>
+<li><p>Programa de capacitación en SST.</p></li>
+<li><p>Política de Seguridad y Salud en el Trabajo.</p></li>
+<li><p>Plan Anual de Trabajo.</p></li>
+<li><p>Archivo y retención documental.</p></li>
+<li><p>Descripción sociodemográfica y diagnóstico de condiciones de salud.</p></li>
+<li><p>Actividades de medicina del trabajo y prevención.</p></li>
+<li><p>Evaluaciones médicas ocupacionales.</p></li>
+<li><p>Restricciones y recomendaciones médico-laborales.</p></li>
+<li><p>Reporte de accidentes de trabajo y enfermedades laborales.</p></li>
+<li><p>Investigación de incidentes, accidentes y enfermedades laborales.</p></li>
+<li><p>Identificación de peligros y evaluación de riesgos.</p></li>
+<li><p>Mantenimiento periódico de instalaciones, equipos y herramientas.</p></li>
+<li><p>Entrega de elementos de protección personal.</p></li>
+<li><p>Plan de prevención, preparación y respuesta ante emergencias.</p></li>
+<li><p>Conformación y capacitación de la brigada de emergencias.</p></li>
+<li><p>Revisión anual por parte de la alta dirección.</p></li>
+</ol>
+<p><strong>Artículo 10. Diseño e implementación del SG-SST para empresas de once (11) a cincuenta (50) trabajadores.</strong></p>
+<p>Establece quiénes están autorizados para diseñar e implementar el SG-SST en las empresas de este grupo.</p>
+<p>La actividad puede ser realizada por:</p>
+<ul>
+<li><p>Tecnólogos en Seguridad y Salud en el Trabajo con licencia vigente, mínimo dos años de experiencia certificada y curso virtual de 50 horas en SST.</p></li>
+<li><p>Profesionales en SST y profesionales con posgrado en SST, con licencia vigente y el curso virtual de 50 horas.</p></li>
+</ul>
+<p><strong>Artículo 16. Empresas de más de cincuenta (50) trabajadores clasificadas en riesgo I, II, III, IV o V y empresas de cincuenta (50) o menos trabajadores clasificadas en riesgo IV o V.</strong></p>
+<p>Estas empresas deben cumplir un conjunto más amplio de estándares, entre ellos:</p>
+<ol type="1">
+<li><p>Asignación de una persona competente para diseñar e implementar el SG-SST.</p></li>
+<li><p>Asignación de recursos para el sistema.</p></li>
+<li><p>Afiliación al Sistema de Seguridad Social Integral.</p></li>
+<li><p>Conformación del COPASST.</p></li>
+<li><p>Conformación del Comité de Convivencia Laboral.</p></li>
+<li><p>Capacitación anual en SST.</p></li>
+<li><p>Política y objetivos de SST.</p></li>
+<li><p>Evaluación inicial del SG-SST.</p></li>
+<li><p>Plan Anual de Trabajo.</p></li>
+<li><p>Archivo y retención documental.</p></li>
+<li><p>Rendición de cuentas.</p></li>
+<li><p>Matriz legal actualizada.</p></li>
+<li><p>Mecanismos de comunicación.</p></li>
+<li><p>Gestión de adquisiciones y proveedores.</p></li>
+<li><p>Gestión del cambio.</p></li>
+<li><p>Identificación de peligros y valoración de riesgos.</p></li>
+<li><p>Evaluaciones médicas ocupacionales.</p></li>
+<li><p>Programas de vigilancia epidemiológica.</p></li>
+<li><p>Reporte e investigación de accidentes y enfermedades laborales.</p></li>
+<li><p>Inspecciones y mantenimiento de instalaciones.</p></li>
+<li><p>Entrega de elementos de protección personal.</p></li>
+<li><p>Plan de prevención y respuesta ante emergencias.</p></li>
+<li><p>Brigada de emergencias.</p></li>
+<li><p>Auditoría anual.</p></li>
+<li><p>Revisión por parte de la alta dirección y seguimiento al sistema.</p></li>
+</ol>
+<p><strong>Artículo 17. Diseño e implementación del SG-SST para empresas de más de cincuenta (50) trabajadores y empresas de cincuenta (50) o menos trabajadores clasificadas en riesgo IV o V.</strong></p>
+<p>Este artículo establece que el diseño e implementación del SG-SST debe estar a cargo de profesionales en SST o profesionales con posgrado en SST que cuenten con:</p>
+<ul>
+<li><p>Licencia vigente en Seguridad y Salud en el Trabajo.</p></li>
+<li><p>Curso de capacitación virtual de 50 horas en SST.</p></li>
+</ul>
+<p>Estos profesionales están facultados para asesorar, capacitar, ejecutar y diseñar el SG-SST conforme a las condiciones establecidas en la norma.</p>
+<p><strong>¿Cuál grupo aplica a TechNova Solutions S.A.S.?</strong></p>
+<p>Grupo aplicable: artículo 9</p>
+<p>Para determinar el grupo aplicable, debemos recordar que TechNova Solutions S.A.S. cuenta con aproximadamente 50 trabajadores y desarrolla actividades de programación, desarrollo de aplicaciones y servicios tecnológicos.</p>
+<p>Para este ejercicio se asumirá que la empresa está clasificada en riesgo I, II o III, según la clasificación que corresponda a su actividad económica y afiliación ante la ARL.</p>
+<p>Por lo tanto, al tener exactamente 50 trabajadores, le corresponde cumplir los estándares establecidos en el <strong>artículo 9 de la Resolución 0312 de 2019</strong>.</p>
+<p>El artículo 10 complementa esta clasificación al establecer quién puede diseñar e implementar el SG-SST.</p>
+<p>Es importante aclarar que, si la empresa estuviera clasificada en riesgo IV o V, tendría que cumplir los estándares del artículo 16, aunque tuviera exactamente 50 trabajadores.</p>
+<p class="aplicacion"><strong>Aplicación práctica en TechNova:</strong></p>
+<p>La empresa deberá:</p>
+<ul>
+<li><p>Contar con una persona competente para diseñar el SG-SST.</p></li>
+<li><p>Afiliar a todos sus trabajadores a salud, pensión y riesgos laborales.</p></li>
+<li><p>Conformar el COPASST y el Comité de Convivencia Laboral.</p></li>
+<li><p>Identificar los peligros presentes en las estaciones de desarrollo y sala de servidores.</p></li>
+<li><p>Implementar medidas de prevención de riesgos biomecánicos, eléctricos y psicosociales.</p></li>
+<li><p>Realizar evaluaciones médicas ocupacionales.</p></li>
+<li><p>Capacitar a sus trabajadores en prevención de accidentes y enfermedades laborales.</p></li>
+<li><p>Elaborar un plan de emergencias.</p></li>
+<li><p>Investigar los incidentes y accidentes laborales.</p></li>
+<li><p>Realizar mantenimiento periódico de las instalaciones y equipos.</p></li>
+<li><p>Establecer un programa de pausas activas y promoción de hábitos saludables.</p></li>
+<li><p>Garantizar que los trabajadores en teletrabajo también estén cubiertos por las actividades de prevención y gestión de riesgos.</p></li>
+</ul>
+
+          </div>
+        </details>
+        </div>
+        <p class="legal-empty" id="legal-empty" hidden>No se encontraron resultados para tu búsqueda.</p>
+      </section>
+
+      <section id="puesto" class="module-section">
+        <div class="section-header">
+          <h2>
+            Puesto de Trabajo Ergonómico Ideal para Desarrolladores de Software
+          </h2>
+          <p>
+            Haz clic en cada componente de la estación de trabajo para conocer
+            las especificaciones técnicas recomendadas.
+          </p>
+        </div>
+
+        <div class="ergo-layout">
+          <div
+            class="card"
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+            "
+          >
+            <svg
+              viewBox="0 0 400 280"
+              style="
+                width: 100%;
+                max-width: 420px;
+                background: #f8fafc;
+                border-radius: 10px;
+                border: 1px solid #e2e8f0;
+              "
+            >
+              <rect
+                x="40"
+                y="165"
+                width="320"
+                height="12"
+                rx="4"
+                fill="#475569"
+              />
+              <rect x="65" y="177" width="12" height="80" fill="#64748b" />
+              <rect x="320" y="177" width="12" height="80" fill="#64748b" />
+              <rect
+                x="145"
+                y="65"
+                width="110"
+                height="68"
+                rx="6"
+                fill="#0f172a"
+                stroke="#0284c7"
+                stroke-width="3"
+              />
+              <rect x="192" y="133" width="16" height="32" fill="#334155" />
+              <rect x="175" y="160" width="50" height="5" fill="#334155" />
+              <rect
+                x="140"
+                y="158"
+                width="75"
+                height="6"
+                rx="2"
+                fill="#10b981"
+              />
+              <rect
+                x="225"
+                y="156"
+                width="22"
+                height="8"
+                rx="4"
+                fill="#10b981"
+              />
+              <rect
+                x="75"
+                y="110"
+                width="14"
+                height="75"
+                rx="6"
+                fill="#0284c7"
+              />
+              <rect
+                x="75"
+                y="180"
+                width="60"
+                height="12"
+                rx="5"
+                fill="#0284c7"
+              />
+              <line
+                x1="105"
+                y1="192"
+                x2="105"
+                y2="245"
+                stroke="#334155"
+                stroke-width="6"
+              />
+              <line
+                x1="80"
+                y1="245"
+                x2="130"
+                y2="245"
+                stroke="#334155"
+                stroke-width="6"
+              />
+              <circle
+                cx="320"
+                cy="40"
+                r="16"
+                fill="#fde047"
+                stroke="#eab308"
+                stroke-width="2"
+              />
+              <rect
+                x="275"
+                y="177"
+                width="40"
+                height="14"
+                rx="3"
+                fill="#f59e0b"
+              />
+              <text
+                x="200"
+                y="25"
+                text-anchor="middle"
+                font-size="12"
+                fill="#334155"
+                font-weight="bold"
+              >
+                Estación Ergonómica TechNova
+              </text>
+            </svg>
+          </div>
+
+          <div class="card">
+            <div id="ergo-buttons"></div>
+            <div
+              id="ergo-detail"
+              style="
+                margin-top: 1rem;
+                padding: 1rem;
+                background: #f1f5f9;
+                border-radius: 8px;
+                border-left: 4px solid var(--accent);
+              "
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="checklist" class="module-section">
+        <div class="section-header">
+          <h2>Lista de Chequeo de Aseguramiento de Calidad (QA) en SST</h2>
+          <p>
+            Marca los criterios que cumple tu estación de trabajo actual para
+            evaluar ergonomía, carga mental y seguridad.
+          </p>
+        </div>
+
+        <div class="card">
+          <div id="qa-checklist-container"></div>
+
+          <div class="qa-result-box">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+              "
+            >
+              <h3 id="qa-score-text">
+                Cumplimiento actual: 0% (0 de 20 criterios)
+              </h3>
+              <span id="qa-status-badge" class="badge risk-alto"
+                >Riesgo Alto - Requiere Intervención</span
+              >
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="qa-progress-fill"></div>
+            </div>
+            <p
+              id="qa-recommendation"
+              style="font-size: 0.92rem; color: #cbd5e1; margin-top: 0.5rem"
+            >
+              Selecciona los ítems verificados en tu puesto de trabajo para
+              obtener el diagnóstico preventivo.
+            </p>
+            <button
+              class="btn btn-primary"
+              style="margin-top: 1rem"
+              onclick="window.print()"
+            >
+              Imprimir / Guardar Reporte PDF
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="alert-banner" class="alert-banner" role="alert">
+      <img id="alert-img" class="alert-img" alt="" />
+      <h4 id="alert-title" style="color: #38bdf8; margin-bottom: 0.35rem">
+        ¡Hora de descansar!
+      </h4>
+      <p id="alert-msg" style="font-size: 0.9rem; margin-bottom: 0.75rem"></p>
+      <button class="btn btn-accent" onclick="closeAlert()">Entendido</button>
+    </div>
+
+    <footer>
+      <p>
+        <strong>&Copy; TechNova Solutions S.A.S.</strong> — Portal de Seguridad y Salud
+        en el Trabajo (SG-SST) | Basado en GTC 45 y Decreto 1072 de 2015.
+      </p>
+    </footer>
+
+    <input type="file" id="img-picker" accept="image/*" hidden />
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" id="lb-close" aria-label="Cerrar">✕</button>
+      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+      <figure>
+        <img id="lb-img" alt="" />
+        <figcaption id="lb-cap"></figcaption>
+      </figure>
+      <button class="lb-nav lb-next" id="lb-next" aria-label="Siguiente">›</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
